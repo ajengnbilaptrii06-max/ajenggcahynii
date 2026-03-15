@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Portfolio Ajeng</title>
+
+<style>
+
+body{
+margin:0;
+font-family: 'Cornella-Reguler';
+background: linear-gradient(180deg,#0b0b2b,#2e2b55);
+color:white;
+text-align:center;
+}
+
+/* background stars */
+body::before{
+content:"";
+position:fixed;
+width:100%;
+height:100%;
+background-image: radial-gradient(white 1px, transparent 1px);
+background-size:40px 40px;
+opacity:0.2;
+z-index:-1;
+}
+
+/* hero */
+.hero{
+padding-top:60px;
+}
+
+.profile{
+width:150px;
+height:150px;
+border-radius:50%;
+border:6px solid #f6c85f;
+object-fit:cover;
+}
+
+h1{
+font-size:40px;
+margin:15px 0;
+color:#a7a9ff;
+}
+
+.desc{
+max-width:500px;
+margin:auto;
+opacity:0.9;
+}
+
+.button{
+margin-top:25px;
+background:#f6c85f;
+padding:14px 35px;
+border-radius:30px;
+display:inline-block;
+color:black;
+font-weight:bold;
+text-decoration:none;
+}
+
+/* card section */
+
+.section{
+margin:40px auto;
+padding:30px;
+max-width:600px;
+background:rgba(255,255,255,0.07);
+border-radius:20px;
+box-shadow:0 0 20px rgba(0,0,0,0.2);
+}
+
+.section h2{
+color:#f6c85f;
+margin-bottom:25px;
+}
+
+.item{
+text-align:left;
+margin:20px 0;
+}
+
+.item strong{
+color:#f6c85f;
+}
+
+/* project cards */
+
+.project{
+background:#2d2b52;
+padding:20px;
+border-radius:15px;
+margin:15px 0;
+}
+
+/* social cards */
+
+.social-card{
+background:rgba(255,255,255,0.07);
+padding:30px;
+border-radius:20px;
+margin:25px auto;
+max-width:500px;
+}
+
+.social-card h3{
+margin-top:10px;
+}
+
+/* footer nav */
+
+.bottom-nav{
+position:fixed;
+bottom:15px;
+left:50%;
+transform:translateX(-50%);
+background:rgba(255,255,255,0.1);
+padding:10px;
+border-radius:40px;
+display:flex;
+gap:20px;
+}
+
+.bottom-nav a{
+text-decoration:none;
+color:white;
+padding:10px 20px;
+border-radius:20px;
+}
+
+.bottom-nav a.active{
+background:#f6c85f;
+color:black;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+
+<div class="hero">
+
+<img src="Ajeng.jpeg" class="profile">
+
+<h1>Halo, Aku Ajeng Cahyani Nabilah Putri!</h1>
+
+<p class="desc">
+Kepercayaan Diri & Self-love: Menekankan bahwa makeup adalah alat untuk mempercantik diri dan meningkatkan rasa percaya diri, bukan sekedar menutupi kekurangan.
+</p>
+
+<a href="#" class="button">Say Hi❤️</a>
+
+</div>
+
+
+<!-- DATA DIRI -->
+
+<div class="section">
+
+<h2>Data Diri</h2>
+
+<div class="item">
+<strong>Pendidikan</strong><br>
+Mahasiswa STMIK PPKIA Tarakanita Rahmawati
+</div>
+
+<div class="item">
+<strong>Lokasi</strong><br>
+Tarakan, Kalimantan Utara, Indonesia
+</div>
+
+<div class="item">
+<strong>Minat Utama</strong><br>
+Web Application, Make Up dan Lainnyaa.
+</div>
+
+<div class="item">
+<strong>Fokus Saat Ini</strong><br>
+Mempelajari Database Management
+</div>
+
+</div>
+
+
+<!-- PROJECT -->
+
+<div class="section">
+
+<h2>🚀 Proyek Saya</h2>
+
+<div class="project">
+<h3>Sheet Auto Fill</h3>
+<p>Menggunakan sheet otomatis untuk membantu transaksi di sebuah toko.</p>
+</div>
+
+<div class="project">
+<h3>Chatbot with Integrations</h3>
+<p>Mampu membuat chatbot yang terhubung dengan tools automation.</p>
+</div>
+
+<div class="project">
+<h3>WEB Autonomous</h3>
+<p>Sedang mengembangkan Website autonomous untuk di sebuah toko.</p>
+</div>
+
+</div>
+
+
+<!-- WORK -->
+
+<div class="section">
+
+<h2>🏆 Work Experience</h2>
+
+<p>
+<b>2023 – 2025</b> : Kasir & Pelayanan Pelanggan
+</p>
+
+<p>
+<b>2025 – Sekarang</b> : Konten Make up 
+</p>
+
+</div>
+
+
+<!-- SOCIAL -->
+
+<div class="social-card">
+
+<h2>📸 Instagram</h2>
+
+<p>@ptridumpp._</p>
+<p>@ajengchynptrii._</p>
+
+<p>Ikuti keseharian saya.</p>
+
+</div>
+
+
+<div class="social-card">
+
+<h2>💻 Github</h2>
+
+<p>Lihat Project saya.</p>
+
+</div>
+
+
+<div class="social-card">
+
+<h2>🖼 Gallery</h2>
+
+<p>Lihat koleksi foto & dokumentasi saya.</p>
+
+</div>
+
+
+<p style="margin-bottom:120px;">
+Hubungi saya di : <span style="color:#f6c85f;">ajengnbilaptrii06@gmaill.com</span>
+</p>
+
+
+</div>
+
+
+</body>
+</html>
